@@ -159,6 +159,14 @@ jungle-gtl-engine/
 
 - 한영서([@persona6whenrelease](https://github.com/persona6whenrelease))
 
+그리고 많은 도움을 주신 크래프톤 정글 게임테크랩
+
+- 백승현 코치님
+
+- 임창근 코치님
+
+감사합니다.
+
 
 ## 🧹 정리하고, 닦고, 봉인하자!
 
