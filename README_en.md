@@ -159,6 +159,14 @@ These are the people who built the engine and games with me. Thank you for worki
 
 - 한영서([@persona6whenrelease](https://github.com/persona6whenrelease))
 
+And to KRAFTON Jungle game tech Lab's
+
+- Coach 백승현
+
+- Coach 임창근
+
+who helped us so much, thank you.
+
 
 ## 🧹 Label it, Clean it, Seal it!
 
