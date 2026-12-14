@@ -141,7 +141,7 @@
 
 ## 🛠️ 기술 스택
 
-- **Language**: C++20
+- **Language**: C++17
 
 - **Graphics API**: DirectX 11
 

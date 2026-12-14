@@ -141,7 +141,7 @@ We added a **rendering path for text and sprites** to the 3D editor. Only the gl
 
 ## 🛠️ Tech Stack
 
-- **Language**: C++20
+- **Language**: C++17
 
 - **Graphics API**: DirectX 11
 
