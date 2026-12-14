@@ -92,7 +92,7 @@ DirectX 11과 Dear ImGui로 여러 개의 공이 화면 안에서 움직이며 �
 
 ## 🛠️ 기술 스택
 
-- **Language**: C++20
+- **Language**: C++14
 
 - **Graphics API**: DirectX 11
 

@@ -92,7 +92,7 @@ A physics simulation built with DirectX 11 and Dear ImGui in which multiple ball
 
 ## 🛠️ Tech Stack
 
-- **Language**: C++20
+- **Language**: C++14
 
 - **Graphics API**: DirectX 11
 
